@@ -1,16 +1,20 @@
-# Azure-KQL-Analysis-
 # Azure Network Analytics – Traffic Monitoring & Threat Investigation
 
 ## Project Overview
+
 This hands-on lab explored Azure Network Analytics and its capabilities for monitoring virtual network traffic, identifying unusual communication patterns, and investigating potentially malicious activity.
 
+### What I Did
+- Monitored Azure Virtual Network traffic, reviewing inbound/outbound connections and allowed/denied activity.
+- Used KQL to filter network traffic by IP address, port, and traffic type.
+- Investigated suspicious IP addresses using VirusTotal.
+- Explored NSG security rules to manage network traffic and block specified IP addresses.
+
 ## Project Objectives
-- Monitor inbound and outbound network traffic within an Azure Virtual Network (VNet).
-- Analyze allowed and denied network connections.
-- Identify source and destination IP addresses, ports, packets, and data transfers.
-- Use Kusto Query Language (KQL) to filter and investigate network traffic.
-- Investigate suspicious IP addresses using VirusTotal.
-- Understand how Network Security Groups (NSGs) control network access.
+- Understand inbound and outbound network traffic within an Azure Virtual Network (VNet).
+- Analyze network connections, source and destination IP addresses, and data transfers.
+- Apply KQL filters to investigate network activity.
+- Explore IP reputation analysis and network access controls.
 
 ## Tools & Technologies
 - Microsoft Azure
@@ -21,32 +25,23 @@ This hands-on lab explored Azure Network Analytics and its capabilities for moni
 
 ## Investigation & Activities
 
-**1. Network Traffic Monitoring**
+### 1. Network Traffic Monitoring
+Reviewed network traffic over a selected timeframe, examining allowed and denied connections, inbound and outbound communication, IP addresses, ports, and data transfers.
 
-Reviewed network traffic within an Azure Virtual Network over a selected timeframe. Examined inbound and outbound connections, allowed and denied traffic, source and destination IP addresses, ports, and data transfers.
+### 2. KQL Query Analysis
+Used KQL filtering techniques, including the `where` operator, to narrow results and investigate specific IP addresses, ports, and traffic types.
 
-**2. KQL Query Analysis**
+### 3. IP Address Investigation
+Explored VirusTotal to research suspicious IP addresses and assess their reputation for potential malicious activity.
 
-Used KQL filtering techniques, including the `where` operator, to narrow search results and investigate specific IP addresses, ports, and traffic types.
-
-**3. IP Address Investigation**
-
-Explored using VirusTotal to research suspicious IP addresses and review their reputation for potential malicious activity.
-
-**4. Network Security Group Configuration**
-
-Reviewed NSG inbound and outbound security rules. Explored how to create a Deny rule for a specified IP address, assign a priority, and restrict unwanted network traffic.
-
-## Key Takeaways
-
-- Understanding network traffic patterns and communication flows.
-- Using KQL to filter and investigate network activity.
-- Recognizing potentially suspicious IP addresses and connections.
-- Understanding how NSGs manage network access.
-- Applying network security controls to restrict unwanted traffic.
+### 4. Network Security Group Configuration
+Reviewed inbound and outbound NSG security rules. Practiced configuring Deny rules for specified IP addresses and assigning rule priorities to restrict unwanted traffic.
 
 ## Skills Demonstrated
-Azure Network Security | Network Traffic Analysis | KQL | Threat Investigation | IP Reputation Analysis | NSG Configuration | Inbound & Outbound Traffic Management.<img width="975" height="425" alt="image" src="https://github.com/user-attachments/assets/99abdaf0-d5e8-441c-b60c-25c5e05ce30a" />
+
+Azure Network Security | Network Traffic Analysis | KQL | Threat Investigation | IP Reputation Analysis | NSG Configuration | Inbound & Outbound Traffic Management
+
+<img width="975" height="425" alt="image" src="https://github.com/user-attachments/assets/99abdaf0-d5e8-441c-b60c-25c5e05ce30a" />
 <img width="975" height="427" alt="image" src="https://github.com/user-attachments/assets/abacd066-2ebf-473c-aa23-b3bdc698fa14" />
 
 <img width="719" height="658" alt="image" src="https://github.com/user-attachments/assets/4f82ed51-7dab-4dfe-a0f8-baf126e6bf67" />
