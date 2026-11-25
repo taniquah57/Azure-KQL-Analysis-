@@ -50,7 +50,7 @@ Reviewed inbound and outbound NSG security rules. Practiced configuring Deny rul
 
 Azure Network Security | Network Traffic Analysis | KQL | Threat Investigation | IP Reputation Analysis | NSG Configuration | Inbound & Outbound Traffic Management
 
-What I learned 
+## What I learned 
 
 - Analyze inbound and outbound network traffic to understand communication between systems.
 
