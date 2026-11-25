@@ -31,18 +31,38 @@ Reviewed network traffic over a selected timeframe, examining allowed and denied
 ### 2. KQL Query Analysis
 Used KQL filtering techniques, including the `where` operator, to narrow results and investigate specific IP addresses, ports, and traffic types.
 
+Queried NTANetAnalytics where SrcPublicIps contains "121.37.128.117"
+
+<img width="975" height="425" alt="image" src="https://github.com/user-attachments/assets/99abdaf0-d5e8-441c-b60c-25c5e05ce30a" />
+
 ### 3. IP Address Investigation
 Explored VirusTotal to research suspicious IP addresses and assess their reputation for potential malicious activity.
 
+<img width="1867" height="752" alt="image" src="https://github.com/user-attachments/assets/ee0dd756-c93d-4829-8d54-ad2b027633a7" />
+
+
 ### 4. Network Security Group Configuration
 Reviewed inbound and outbound NSG security rules. Practiced configuring Deny rules for specified IP addresses and assigning rule priorities to restrict unwanted traffic.
+
+<img width="719" height="658" alt="image" src="https://github.com/user-attachments/assets/4f82ed51-7dab-4dfe-a0f8-baf126e6bf67" />
 
 ## Skills Demonstrated
 
 Azure Network Security | Network Traffic Analysis | KQL | Threat Investigation | IP Reputation Analysis | NSG Configuration | Inbound & Outbound Traffic Management
 
-<img width="975" height="425" alt="image" src="https://github.com/user-attachments/assets/99abdaf0-d5e8-441c-b60c-25c5e05ce30a" />
-<img width="975" height="427" alt="image" src="https://github.com/user-attachments/assets/abacd066-2ebf-473c-aa23-b3bdc698fa14" />
+What I learned 
 
-<img width="719" height="658" alt="image" src="https://github.com/user-attachments/assets/4f82ed51-7dab-4dfe-a0f8-baf126e6bf67" />
-<img width="813" height="190" alt="image" src="https://github.com/user-attachments/assets/afe7faa7-6be4-4be2-92f9-447825877c3b" />
+- Analyze inbound and outbound network traffic to understand communication between systems.
+
+- Use KQL queries to filter network activity and investigate specific source IP addresses.
+
+- Identify allowed and denied network connections and understand how they relate to network security.
+
+- Investigate unfamiliar IP addresses using VirusTotal to assess their reputation.
+
+- Understand how Network Security Groups (NSGs) control network access through inbound and outbound security rules.
+
+- Configure deny rules and apply rule priorities to restrict unwanted network traffic.
+
+- Recognize the importance of monitoring network activity and identifying unusual communication patterns.
+
